@@ -25,6 +25,6 @@ git push
 
 In VS Code, the equivalent is to stage and commit in Source Control, then select **Sync Changes**. Changes are not published until committed and pushed.
 
-## Current limitation
+## Contact form
 
-The contact form is configured for Netlify Forms (`data-netlify="true"`). It needs a form backend migration before submissions will be processed on Vercel.
+The contact form submits to Formspree. Verify the form and confirm its email destination in the Formspree dashboard before launch.
