@@ -4,6 +4,14 @@ import Link from 'next/link';
 import { useState } from 'react';
 import { founders, journeyPhotos, programs } from './data';
 
+const skills = [
+  { title: 'Practical technology', description: 'Learn through tools, experiments and meaningful challenges.' },
+  { title: 'Creative problem-solving', description: 'Move from assumptions to testable ideas.' },
+  { title: 'Collaboration', description: 'Work in teams, share perspectives and improve together.' },
+  { title: 'Communication', description: 'Present thinking clearly and respond with confidence.' },
+  { title: 'Responsible innovation', description: 'Consider the purpose and impact of every solution.' }
+];
+
 function Icon({name}:{name:string}) {
   const paths: Record<string,string> = {
     arrow: 'M5 12h14M13 6l6 6-6 6',
@@ -15,6 +23,7 @@ function Icon({name}:{name:string}) {
 
 export default function Home() {
   const [activeStage, setActiveStage] = useState(0);
+  const [activeSkill, setActiveSkill] = useState(0);
   const stages = [
     ['Understand', 'Listen, observe and frame a real-world problem.', 'Empathy interviews'],
     ['Experiment', 'Try ideas, test assumptions and learn quickly.', 'Prompt and prototype'],
@@ -99,11 +108,26 @@ export default function Home() {
         <section className="beyond-section">
           <div className="beyond-heading"><span className="eyebrow">Learning beyond textbooks</span><h2>Skills students can use anywhere.</h2></div>
           <div className="beyond-grid">
-            <article className="beyond-feature"><span className="feature-icon"><Icon name="spark"/></span><h3>Practical technology</h3><p>Learn through tools, experiments and meaningful challenges.</p></article>
-            <article><h3>Creative problem-solving</h3><p>Move from assumptions to testable ideas.</p></article>
-            <article><h3>Collaboration</h3><p>Work in teams, share perspectives and improve together.</p></article>
-            <article><h3>Communication</h3><p>Present thinking clearly and respond with confidence.</p></article>
-            <article><h3>Responsible innovation</h3><p>Consider the purpose and impact of every solution.</p></article>
+            <div className="beyond-feature" id="skill-spotlight" aria-live="polite">
+              <span className="feature-icon"><Icon name="spark"/></span>
+              <span className="beyond-feature-label">Skill spotlight {activeSkill + 1} of {skills.length}</span>
+              <h3>{skills[activeSkill].title}</h3>
+              <p>{skills[activeSkill].description}</p>
+            </div>
+            {skills.map((skill, index) => index !== activeSkill && (
+              <button
+                className="beyond-skill"
+                type="button"
+                key={skill.title}
+                aria-label={`Feature ${skill.title}`}
+                aria-controls="skill-spotlight"
+                onClick={() => setActiveSkill(index)}
+              >
+                <h3>{skill.title}</h3>
+                <p>{skill.description}</p>
+                <span className="beyond-skill-action">Explore skill <Icon name="arrow" /></span>
+              </button>
+            ))}
           </div>
         </section>
 

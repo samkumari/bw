@@ -57,7 +57,7 @@ export function Footer() {
       <footer className="site-footer">
         <div className="footer-brand"><img src="/logo.png" alt="BridgeWay"/><p>Bridging Classrooms to Real-World Possibilities.</p></div>
         <div><strong>Explore</strong><Link href="/programs">Programs</Link><Link href="/institutions">For Institutions</Link><Link href="/impact">Our Impact</Link><Link href="/discovery-lab">Discovery Lab</Link></div>
-        <div><strong>Company</strong><Link href="/about">About Us</Link><Link href="/contact">Contact</Link><a href="https://www.linkedin.com/company/bridgewayy/" target="_blank" rel="noreferrer">LinkedIn</a></div>
+        <div><strong>Company</strong><Link href="/about">About Us</Link><Link href="/contact">Contact</Link><a href="https://linkedin.com/company/bridgewayindia" target="_blank" rel="noreferrer">LinkedIn</a></div>
         <div><strong>Contact</strong><a href="mailto:bridgewayy4@gmail.com">bridgewayy4@gmail.com</a><a href="tel:+917093634108">+91 70936 34108</a><span>Hyderabad, Telangana</span></div>
       </footer>
       <a className="whatsapp" href="https://wa.me/917093634108" target="_blank" rel="noreferrer" aria-label="Contact BridgeWay on WhatsApp">

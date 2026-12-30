@@ -8,7 +8,7 @@ export default function ContactPage() {
     <main>
       <section className="page-hero"><span className="eyebrow">Contact and demo booking</span><h1>Let&apos;s Create Something Meaningful Together.</h1></section>
       <section className="content-section contact-layout">
-        <div><h2>BridgeWay</h2><p>Share a few details and the team can help plan a future-ready learning experience.</p><p><strong>Email</strong><br/><a href="mailto:bridgewayy4@gmail.com">bridgewayy4@gmail.com</a></p><p><strong>Phone</strong><br/><a href="tel:+917093634108">+91 70936 34108</a><br/><a href="tel:+919398723520">+91 93987 23520</a></p><p><strong>Location</strong><br/>Hyderabad, Telangana, India</p><p><a href="https://www.linkedin.com/company/bridgewayy/" target="_blank" rel="noreferrer">Visit BridgeWay on LinkedIn</a></p></div>
+        <div><h2>BridgeWay</h2><p>Share a few details and the team can help plan a future-ready learning experience.</p><p><strong>Email</strong><br/><a href="mailto:bridgewayy4@gmail.com">bridgewayy4@gmail.com</a></p><p><strong>Phone</strong><br/><a href="tel:+917093634108">+91 70936 34108</a><br/><a href="tel:+919398723520">+91 93987 23520</a></p><p><strong>Location</strong><br/>Hyderabad, Telangana, India</p><p><a href="https://linkedin.com/company/bridgewayindia" target="_blank" rel="noreferrer">Visit BridgeWay on LinkedIn</a></p></div>
         <form name="institution-demo" method="POST" action="https://formspree.io/f/xjyrzkky">
           {stage === 1 ? (
             <>

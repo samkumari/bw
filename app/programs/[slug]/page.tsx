@@ -25,7 +25,11 @@ export default async function ProgramDetail({params}:{params:Promise<{slug:strin
         </div>
         <aside className="detail-sidebar">
           <h3>Program essentials</h3>
-          <dl><dt>Recommended age</dt><dd>{program.age}</dd><dt>Duration</dt><dd>{program.duration}</dd><dt>Format</dt><dd>{program.format}</dd></dl>
+          <dl className="program-essentials">
+            <div><dt>Recommended age</dt><dd>{program.age}</dd></div>
+            <div><dt>Duration</dt><dd>{program.duration}</dd></div>
+            <div><dt>Format</dt><dd>{program.format}</dd></div>
+          </dl>
           <h3>Hands-on activities</h3><ul>{program.activities.map(item => <li key={item}>{item}</li>)}</ul>
           <h3>Infrastructure</h3><ul>{program.requirements.map(item => <li key={item}>{item}</li>)}</ul>
         </aside>
